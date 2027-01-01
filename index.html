@@ -1,1 +1,192 @@
-<h1>Halo, selamat datang di portofolio Meutya Menulis!</h1>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meutya Menulis — Portofolio & Catatan Harian</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #faf9f6;
+            --text: #2c2c2c;
+            --muted: #6e6e6e;
+            --border: #e5e3dc;
+            --accent: #4a5d4e;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+            padding: 2rem 1.25rem;
+        }
+        .container {
+            max-width: 680px;
+            margin: 0 auto;
+        }
+        /* Header & Navigasi */
+        header {
+            padding: 2.5rem 0 2rem;
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 2.5rem;
+        }
+        header h1 {
+            font-family: 'Lora', serif;
+            font-size: 2rem;
+            font-weight: 600;
+            margin-bottom: 0.4rem;
+        }
+        header p {
+            color: var(--muted);
+            font-size: 0.95rem;
+            margin-bottom: 1.2rem;
+        }
+        nav a {
+            text-decoration: none;
+            color: var(--text);
+            font-size: 0.9rem;
+            font-weight: 500;
+            margin-right: 1.5rem;
+            padding-bottom: 2px;
+            border-bottom: 1px solid transparent;
+            transition: border-color 0.2s;
+        }
+        nav a:hover {
+            border-color: var(--accent);
+            color: var(--accent);
+        }
+        /* Bagian Konten */
+        section {
+            margin-bottom: 3rem;
+        }
+        h2 {
+            font-family: 'Lora', serif;
+            font-size: 1.3rem;
+            margin-bottom: 1.2rem;
+            color: var(--text);
+        }
+        /* Kartu Portofolio */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1rem;
+        }
+        .card {
+            background: #ffffff;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 1.25rem;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.04);
+        }
+        .card h3 {
+            font-family: 'Lora', serif;
+            font-size: 1.05rem;
+            margin-bottom: 0.3rem;
+        }
+        .card p {
+            font-size: 0.9rem;
+            color: var(--muted);
+        }
+        /* Daftar Tulisan Harian */
+        .post-list {
+            list-style: none;
+        }
+        .post-item {
+            padding: 1rem 0;
+            border-bottom: 1px dashed var(--border);
+            display: flex;
+            flex-direction: column;
+            gap: 0.2rem;
+        }
+        .post-date {
+            font-size: 0.8rem;
+            color: var(--muted);
+        }
+        .post-item a {
+            font-family: 'Lora', serif;
+            font-size: 1.1rem;
+            color: var(--text);
+            text-decoration: none;
+        }
+        .post-item a:hover {
+            color: var(--accent);
+            text-decoration: underline;
+        }
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 2rem 0 1rem;
+            font-size: 0.85rem;
+            color: var(--muted);
+            border-top: 1px solid var(--border);
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Meutya Menulis</h1>
+            <p>Ruang kecil untuk menyimpan karya pilihan, catatan keseharian, dan refleksi dalam bentuk tulisan.</p>
+            <nav>
+                <a href="#tentang">Tentang</a>
+                <a href="#portofolio">Portofolio</a>
+                <a href="#tulisan">Tulisan Harian</a>
+                <a href="#kontak">Kontak</a>
+            </nav>
+        </header>
+
+        <section id="tentang">
+            <h2>Halo, selamat datang!</h2>
+            <p>Aku seorang penulis yang senang merangkai cerita dan berbagi sudut pandang sehari-hari. Di website ini, kamu bisa melihat beberapa proyek tulisan yang pernah aku kerjakan serta membaca jurnal harianku.</p>
+        </section>
+
+        <section id="portofolio">
+            <h2>Portofolio Pilihan</h2>
+            <div class="portfolio-grid">
+                <div class="card">
+                    <h3>Judul Karya Pertama</h3>
+                    <p>Tuliskan deskripsi singkat tentang karya ini, misalnya artikel opini, esai, cerpen, atau proyek copywriting yang pernah kamu buat.</p>
+                </div>
+                <div class="card">
+                    <h3>Judul Karya Kedua</h3>
+                    <p>Deskripsi singkat karya kedua. Nanti bagian ini bisa kamu ubah dan tambahkan link ke dokumen atau platform lain.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="tulisan">
+            <h2>Tulisan Harian</h2>
+            <ul class="post-list">
+                <li class="post-item">
+                    <span class="post-date">1 Januari 2027</span>
+                    <a href="#">Memulai Kebiasaan Menulis di Awal Tahun</a>
+                </li>
+                <li class="post-item">
+                    <span class="post-date">31 Desember 2026</span>
+                    <a href="#">Catatan Kecil Sebelum Tahun Berganti</a>
+                </li>
+            </ul>
+        </section>
+
+        <section id="kontak">
+            <h2>Mari Terhubung</h2>
+            <p>Tertarik berkolaborasi atau sekadar menyapa? Kamu bisa menghubungiku melalui email di <strong>emailkamu@gmail.com</strong> atau Instagram <strong>@usernamekamu</strong>.</p>
+        </section>
+
+        <footer>
+            <p>© 2027 Meutya Menulis. Dibuat dengan sederhana di GitHub Pages.</p>
+        </footer>
+    </div>
+</body>
+</html>
